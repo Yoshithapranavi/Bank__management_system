@@ -55,6 +55,8 @@ From the project root on Windows:
 .\mvnw.cmd spring-boot:run
 ```
 
+The app runs locally on `http://localhost:8081/` because `8080` is occupied on this machine.
+
 Or compile first:
 
 ```powershell
